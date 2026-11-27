@@ -137,8 +137,10 @@
               e.preventDefault();
               onClose?.();
             }
-          }}>✕</button
+          }}
         >
+          ✕
+        </button>
       </div>
       <!-- Modal content area - snippet for custom content -->
       <div class="modal-content">

@@ -39,8 +39,10 @@
     </li>
     <li>
       <strong>Interests:</strong> Playing music, building mechanical keyboards, and traveling to <LinkButton
-        onclick={() => (showTravel = true)}>cool places</LinkButton
-      >.
+        onclick={() => (showTravel = true)}
+      >
+        cool places
+      </LinkButton>.
     </li>
   </ul>
 
@@ -52,9 +54,9 @@
   />
 
   <p class="family-closing">
-    I am blessed with a <LinkButton onclick={() => (showFamily = true)}
-      >lovely wife and two kids</LinkButton
-    >, who constantly remind me that:
+    I am blessed with a <LinkButton onclick={() => (showFamily = true)}>
+      lovely wife and two kids
+    </LinkButton>, who constantly remind me that:
   </p>
 
   <Quote>The days are long, but the years are short.</Quote>
